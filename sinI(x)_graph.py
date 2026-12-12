@@ -1,0 +1,18 @@
+import matplotlib.pyplot as plt
+import  numpy as np
+x=np.linspace(-2*np.pi,2*np.pi,2000)
+y=np.sin(x)
+plt.gca().spines["left"].set_position("zero")
+plt.gca().spines["bottom"].set_position("zero")
+plt.gca().spines["right"].set_color("none")
+plt.gca().spines["top"].set_color("none")
+plt.xlim([-2*np.pi,2*np.pi])
+plt.ylim([-1,1])
+plt.xticks([-np.pi/2,-np.pi,-3*np.pi/2,-2*np.pi,0,np.pi/2,np.pi,3*np.pi/2,2*np.pi],["-2π","-3π/2","-π","-π/2","0","π/2","π","3π/2","2π"])
+plt.yticks([-1,1])
+plt.plot(x,y)
+plt.grid(True)
+plt.legend()
+plt.xlabel("x axis")
+plt.ylabel("sin(x)")
+plt.show()
